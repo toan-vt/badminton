@@ -1,23 +1,5 @@
 [
   {
-    "title": "MBB Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1440754429",
-    "event_id": "1440754429",
-    "description": "Tuesday, December 8, 2026, 4:30pm - 7pm Woodruff PE Center Court #3, Woodruff PE Center Court #4"
-  },
-  {
-    "title": "KettleBell Strength Lab (Noni)",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1421171530",
-    "event_id": "1421171530",
-    "description": "Tuesday, December 8, 2026, 4:30pm - 5:20pm Woodruff PE Center Aerobics Room"
-  },
-  {
-    "title": "Hip Hop/K-Pop Dance (Maki)",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1421118919",
-    "event_id": "1421118919",
-    "description": "Tuesday, December 8, 2026, 5:30pm - 6:20pm Woodruff PE Center multipurpose room, wrestling,aerobics,yoga,martial arts"
-  },
-  {
     "title": "EDC",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1426414471",
     "event_id": "1426414471",
@@ -598,5 +580,23 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1451068128",
     "event_id": "1451068128",
     "description": "Friday, January 8, 2027, 8am - 6pm Woodruff PE Center Large class room"
+  },
+  {
+    "title": "WBB",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1470791338",
+    "event_id": "1470791338",
+    "description": "Saturday, January 9, 2027, 11:30am - 12:30pm Woodruff PE Center Large class room"
+  },
+  {
+    "title": "WBB v Rochester",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1398863350",
+    "event_id": "1398863350",
+    "description": "Saturday, January 9, 2027, 12pm - 2pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4"
+  },
+  {
+    "title": "MBB v Rochester",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1398892712",
+    "event_id": "1398892712",
+    "description": "Saturday, January 9, 2027, 2pm - 4pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4"
   }
 ]
