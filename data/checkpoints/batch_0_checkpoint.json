@@ -1,29 +1,5 @@
 [
   {
-    "title": "WBB Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1436551804",
-    "event_id": "1436551804",
-    "description": "Sunday, November 29, 2026, 11am - 1pm Woodruff PE Center Auxillary Court, Woodruff PE Center Auxillary Court 2, Woodruff PE Center Auxillary Court 1"
-  },
-  {
-    "title": "Dance Net Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1426414461",
-    "event_id": "1426414461",
-    "description": "Sunday, November 29, 2026, 12pm - 3pm Woodruff PE Center - Dance Studio"
-  },
-  {
-    "title": "MBB v Oglethorpe",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1398863345",
-    "event_id": "1398863345",
-    "description": "Sunday, November 29, 2026, 2pm - 5pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4"
-  },
-  {
-    "title": "VB Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1475932002",
-    "event_id": "1475932002",
-    "description": "Sunday, November 29, 2026, 5pm - 7pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4"
-  },
-  {
     "title": "Rise & Ride (Laniah)",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1421170170",
     "event_id": "1421170170",
@@ -409,15 +385,15 @@
   },
   {
     "title": "MBB Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1440754426",
-    "event_id": "1440754426",
-    "description": "Tuesday, December 1, 2026, 4:30pm - 7pm Woodruff PE Center Court #2, Woodruff PE Center Court #1"
-  },
-  {
-    "title": "MBB Practice",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1440754425",
     "event_id": "1440754425",
     "description": "Tuesday, December 1, 2026, 4:30pm - 7pm Woodruff PE Center Court #3, Woodruff PE Center Court #4"
+  },
+  {
+    "title": "MBB Practice",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1440754426",
+    "event_id": "1440754426",
+    "description": "Tuesday, December 1, 2026, 4:30pm - 7pm Woodruff PE Center Court #2, Woodruff PE Center Court #1"
   },
   {
     "title": "KettleBell Strength Lab (Noni)",
@@ -598,5 +574,35 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1411430694",
     "event_id": "1411430694",
     "description": "Wednesday, December 2, 2026, 11:30am - 12:45pm Woodruff PE Center Aerobics Room"
+  },
+  {
+    "title": "Power Yoga (Savvy)",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1421118912",
+    "event_id": "1421118912",
+    "description": "Wednesday, December 2, 2026, 12pm - 12:40pm Woodruff PE Center multipurpose room, wrestling,aerobics,yoga,martial arts"
+  },
+  {
+    "title": "DANC 423R 1 2419",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1380180960",
+    "event_id": "1380180960",
+    "description": "Wednesday, December 2, 2026, 1pm - 2:15pm Woodruff PE Center - Dance Studio"
+  },
+  {
+    "title": "AthRec Leadership Meeting",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1413777901",
+    "event_id": "1413777901",
+    "description": "Wednesday, December 2, 2026, 1pm - 2:30pm Woodruff PE Center small class room"
+  },
+  {
+    "title": "PE 167 2 4458",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1411430695",
+    "event_id": "1411430695",
+    "description": "Wednesday, December 2, 2026, 1pm - 2:15pm Woodruff PE Center Aerobics Room"
+  },
+  {
+    "title": "WVB Watch Party",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1477711842",
+    "event_id": "1477711842",
+    "description": "Wednesday, December 2, 2026, 2pm - 4pm Woodruff PE Center Large class room"
   }
 ]
