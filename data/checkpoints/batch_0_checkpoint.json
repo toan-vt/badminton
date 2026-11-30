@@ -90,6 +90,12 @@
     "description": "Monday, November 30, 2026, 2:30pm - 3:45pm Woodruff PE Center - Dance Studio"
   },
   {
+    "title": "WBB PREGAME Meal",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1477857851",
+    "event_id": "1477857851",
+    "description": "Monday, November 30, 2026, 3:30pm - 4pm Woodruff PE Center Large class room"
+  },
+  {
     "title": "EDC",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1426414462",
     "event_id": "1426414462",
@@ -378,6 +384,12 @@
     "description": "Tuesday, December 1, 2026, 3pm - 4:30pm Woodruff PE Center Indoor Tennis court #7 (roof), Woodruff PE Center Indoor Tennis court #8 (roof), Woodruff PE Center Indoor Tennis court #9 (roof), Woodruff PE Center Indoor Tennis court #10 (roof), Woodruff PE Center Indoor Tennis Court  #11,…"
   },
   {
+    "title": "W Soccer Meeting",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1478035608",
+    "event_id": "1478035608",
+    "description": "Tuesday, December 1, 2026, 3:30pm - 4:30pm Woodruff PE Center Large class room"
+  },
+  {
     "title": "Align & Flow Yoga (Stacy)",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1421118910",
     "event_id": "1421118910",
@@ -385,15 +397,15 @@
   },
   {
     "title": "MBB Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1440754425",
-    "event_id": "1440754425",
-    "description": "Tuesday, December 1, 2026, 4:30pm - 7pm Woodruff PE Center Court #3, Woodruff PE Center Court #4"
-  },
-  {
-    "title": "MBB Practice",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1440754426",
     "event_id": "1440754426",
     "description": "Tuesday, December 1, 2026, 4:30pm - 7pm Woodruff PE Center Court #2, Woodruff PE Center Court #1"
+  },
+  {
+    "title": "MBB Practice",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1440754425",
+    "event_id": "1440754425",
+    "description": "Tuesday, December 1, 2026, 4:30pm - 7pm Woodruff PE Center Court #3, Woodruff PE Center Court #4"
   },
   {
     "title": "KettleBell Strength Lab (Noni)",
@@ -598,11 +610,5 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1411430695",
     "event_id": "1411430695",
     "description": "Wednesday, December 2, 2026, 1pm - 2:15pm Woodruff PE Center Aerobics Room"
-  },
-  {
-    "title": "WVB Watch Party",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1477711842",
-    "event_id": "1477711842",
-    "description": "Wednesday, December 2, 2026, 2pm - 4pm Woodruff PE Center Large class room"
   }
 ]
