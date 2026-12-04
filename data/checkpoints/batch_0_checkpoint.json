@@ -126,6 +126,12 @@
     "description": "Friday, December 4, 2026, 4:30pm - 6:30pm Woodruff PE Center Aerobics Room"
   },
   {
+    "title": "CS Men's Ultimate",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1480497513",
+    "event_id": "1480497513",
+    "description": "Friday, December 4, 2026, 5pm - 7pm Woodruff PE Center Auxillary Court, Woodruff PE Center Auxillary Court 2, Woodruff PE Center Auxillary Court 1"
+  },
+  {
     "title": "Emotion Dance Rehearsal",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1433291040",
     "event_id": "1433291040",
@@ -490,11 +496,5 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1480198894",
     "event_id": "1480198894",
     "description": "Monday, December 7, 2026, 5pm - 7pm Woodruff PE Center Large class room"
-  },
-  {
-    "title": "CS Exec Meeting",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1430032220",
-    "event_id": "1430032220",
-    "description": "Monday, December 7, 2026, 5:15pm - 6:15pm Woodruff PE Center 2nd conference room"
   }
 ]
