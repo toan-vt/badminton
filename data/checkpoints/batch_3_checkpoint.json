@@ -1,35 +1,5 @@
 [
   {
-    "title": "DANC 323R 1 1921",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1460809956",
-    "event_id": "1460809956",
-    "description": "Monday, January 11, 2027, 11:30am - 12:45pm Woodruff PE Center - Dance Studio"
-  },
-  {
-    "title": "PE 164 3 5591",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1471960325",
-    "event_id": "1471960325",
-    "description": "Monday, January 11, 2027, 11:30am - 12:45pm Woodruff PE Center Aerobics Room"
-  },
-  {
-    "title": "DANC 423R 1 1922",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1460809957",
-    "event_id": "1460809957",
-    "description": "Monday, January 11, 2027, 1pm - 2:15pm Woodruff PE Center - Dance Studio"
-  },
-  {
-    "title": "DANC 322R 1 1923",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1460809958",
-    "event_id": "1460809958",
-    "description": "Monday, January 11, 2027, 2:30pm - 3:45pm Woodruff PE Center - Dance Studio"
-  },
-  {
-    "title": "Track Throws Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1446531265",
-    "event_id": "1446531265",
-    "description": "Tuesday, January 12, 2027, 8am - 3:30pm Woodruff PE Center Mcdonough Field"
-  },
-  {
     "title": "Safety Meeting",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1466766674",
     "event_id": "1466766674",
@@ -424,5 +394,11 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1398892714",
     "event_id": "1398892714",
     "description": "Sunday, January 17, 2027, 2pm - 4pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4"
+  },
+  {
+    "title": "Weekly Athletic Events Meeting",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1423694822",
+    "event_id": "1423694822",
+    "description": "Monday, January 18, 2027, 10am - 10:30am Woodruff PE Center Large class room"
   }
 ]
