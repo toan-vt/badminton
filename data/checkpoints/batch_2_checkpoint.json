@@ -1,11 +1,5 @@
 [
   {
-    "title": "PE 285 4 5738",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1471954579",
-    "event_id": "1471954579",
-    "description": "Wednesday, January 13, 2027, 1pm - 2:15pm Woodruff PE Center small class room"
-  },
-  {
     "title": "DANC 322R 1 1923",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1460809966",
     "event_id": "1460809966",
@@ -64,6 +58,18 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483099615",
     "event_id": "1483099615",
     "description": "Wednesday, January 13, 2027, 6:30pm - 8pm Woodruff PE Center Candler Field #4"
+  },
+  {
+    "title": "CS Swimming",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562841",
+    "event_id": "1483562841",
+    "description": "Wednesday, January 13, 2027, 6:30pm - 8pm Woodruff PE Center Pool lap lane"
+  },
+  {
+    "title": "CS Tennis",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562421",
+    "event_id": "1483562421",
+    "description": "Wednesday, January 13, 2027, 7pm - 8:30pm Woodruff PE Center All Indoor Tennis courts"
   },
   {
     "title": "CS Men's Volleyball",
@@ -258,6 +264,18 @@
     "description": "Thursday, January 14, 2027, 6pm - 8pm Woodruff PE Center Auxillary Court 2"
   },
   {
+    "title": "CS Swimming",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562842",
+    "event_id": "1483562842",
+    "description": "Thursday, January 14, 2027, 6:30pm - 8pm Woodruff PE Center Pool lap lane"
+  },
+  {
+    "title": "CS Water Polo",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562843",
+    "event_id": "1483562843",
+    "description": "Thursday, January 14, 2027, 6:30pm - 8:30pm Woodruff PE Center Pool diving well / deep end"
+  },
+  {
     "title": "Tae Kwon Do (John)",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482062045",
     "event_id": "1482062045",
@@ -286,6 +304,12 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483099401",
     "event_id": "1483099401",
     "description": "Thursday, January 14, 2027, 7pm - 8:30pm Woodruff PE Center Auxillary Court 1"
+  },
+  {
+    "title": "CS Tennis",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562422",
+    "event_id": "1483562422",
+    "description": "Thursday, January 14, 2027, 7pm - 8:30pm Woodruff PE Center All Indoor Tennis courts"
   },
   {
     "title": "CS Badminton",
@@ -520,5 +544,17 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483059970",
     "event_id": "1483059970",
     "description": "Tuesday, January 19, 2027, 11:30am - 12:45pm Woodruff PE Center Aerobics Room"
+  },
+  {
+    "title": "PE 167 1 4805",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1471956278",
+    "event_id": "1471956278",
+    "description": "Tuesday, January 19, 2027, 1pm - 2:15pm Woodruff PE Center multipurpose room, wrestling,aerobics,yoga,martial arts"
+  },
+  {
+    "title": "DANC 123R 1 1926",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1460809973",
+    "event_id": "1460809973",
+    "description": "Tuesday, January 19, 2027, 1pm - 2:15pm Woodruff PE Center - Dance Studio"
   }
 ]
