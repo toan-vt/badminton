@@ -1,17 +1,5 @@
 [
   {
-    "title": "WBB Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1478931052",
-    "event_id": "1478931052",
-    "description": "Sunday, December 13, 2026, 11am - 1pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4"
-  },
-  {
-    "title": "MBB Practice",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482105577",
-    "event_id": "1482105577",
-    "description": "Sunday, December 13, 2026, 1pm - 2pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4, Woodruff PE Center Arena Court"
-  },
-  {
     "title": "Mat Pilates (Dorsey)",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1480122888",
     "event_id": "1480122888",
@@ -568,5 +556,65 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1460809958",
     "event_id": "1460809958",
     "description": "Monday, January 11, 2027, 2:30pm - 3:45pm Woodruff PE Center - Dance Studio"
+  },
+  {
+    "title": "SWIM/DIVE Practice",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483061279",
+    "event_id": "1483061279",
+    "description": "Monday, January 11, 2027, 2:30pm - 6pm Woodruff PE Center Pool shallow end, Woodruff PE Center Pool lap lane, Woodruff PE Center Pool diving well / deep end, Woodruff PE Center Pool"
+  },
+  {
+    "title": "MBB/WBB Practice",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482105585",
+    "event_id": "1482105585",
+    "description": "Monday, January 11, 2027, 4pm - 7pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4, Woodruff PE Center Arena Court"
+  },
+  {
+    "title": "Vinyasa Yoga (Melissa)",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482002427",
+    "event_id": "1482002427",
+    "description": "Monday, January 11, 2027, 4:30pm - 5:20pm Woodruff PE Center multipurpose room, wrestling,aerobics,yoga,martial arts"
+  },
+  {
+    "title": "Feel Good Yoga (Melissa)",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482002428",
+    "event_id": "1482002428",
+    "description": "Monday, January 11, 2027, 5:30pm - 6:20pm Woodruff PE Center multipurpose room, wrestling,aerobics,yoga,martial arts"
+  },
+  {
+    "title": "WERQ (Christy)",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482003524",
+    "event_id": "1482003524",
+    "description": "Monday, January 11, 2027, 5:30pm - 6:20pm Woodruff PE Center Aerobics Room"
+  },
+  {
+    "title": "CS Men's LAX",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483099608",
+    "event_id": "1483099608",
+    "description": "Monday, January 11, 2027, 6pm - 8pm Woodruff PE Center Candler Field #3"
+  },
+  {
+    "title": "CS Ultimate - JUICE",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483099607",
+    "event_id": "1483099607",
+    "description": "Monday, January 11, 2027, 6pm - 8pm Woodruff  PE Center Candler Field #1, Woodruff PE Center Candler Field #2"
+  },
+  {
+    "title": "CS Men's Basketball",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483099398",
+    "event_id": "1483099398",
+    "description": "Monday, January 11, 2027, 6pm - 8pm Woodruff PE Center Auxillary Court 2"
+  },
+  {
+    "title": "CS Judo",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483113475",
+    "event_id": "1483113475",
+    "description": "Monday, January 11, 2027, 6:30pm - 8:30pm Woodruff PE Center multipurpose room, wrestling,aerobics,yoga,martial arts"
+  },
+  {
+    "title": "CS Women's LAX",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483099609",
+    "event_id": "1483099609",
+    "description": "Monday, January 11, 2027, 6:30pm - 8pm Woodruff PE Center Candler Field #4"
   }
 ]
