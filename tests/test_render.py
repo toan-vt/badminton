@@ -75,6 +75,15 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(active[-1], "2026-11-30")
         self.assertEqual(cal["weeks_shown"], 4)
 
+    def test_winter_closure_is_marked_closed(self):
+        cal = build_calendar({}, today=date(2026, 12, 18), days_shown=28)
+        by_iso = {d["iso"]: d for d in cal["days"]}
+
+        self.assertFalse(by_iso["2026-12-18"]["closed"])
+        self.assertTrue(by_iso["2026-12-19"]["closed"])
+        self.assertTrue(by_iso["2027-01-03"]["closed"])
+        self.assertFalse(by_iso["2027-01-04"]["closed"])
+
 
 if __name__ == "__main__":
     unittest.main()

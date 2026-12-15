@@ -45,8 +45,41 @@ SUMMER_OPERATING_HOURS = {
     "Sunday": ("10am", "6pm"),
 }
 
+WINTER_BREAK_START = date(2026, 12, 9)
+WINTER_SPECIAL_HOURS_END = date(2026, 12, 18)
+WINTER_SPECIAL_OPERATING_HOURS = {
+    "Monday": ("7am", "7pm"),
+    "Tuesday": ("7am", "7pm"),
+    "Wednesday": ("7am", "7pm"),
+    "Thursday": ("7am", "7pm"),
+    "Friday": ("7am", "7pm"),
+    "Saturday": ("10am", "6pm"),
+    "Sunday": ("10am", "6pm"),
+}
+
+WINTER_CLOSED_START = date(2026, 12, 19)
+WINTER_CLOSED_END = date(2027, 1, 3)
+
+WINTER_RETURN_HOURS_START = date(2027, 1, 4)
+WINTER_RETURN_HOURS_END = date(2027, 1, 10)
+WINTER_RETURN_OPERATING_HOURS = {
+    "Monday": ("8am", "8pm"),
+    "Tuesday": ("8am", "8pm"),
+    "Wednesday": ("8am", "8pm"),
+    "Thursday": ("8am", "8pm"),
+    "Friday": ("8am", "8pm"),
+    "Saturday": ("10am", "6pm"),
+    "Sunday": ("10am", "6pm"),
+}
+
 
 def get_operating_hours(current_date):
+    if WINTER_CLOSED_START <= current_date <= WINTER_CLOSED_END:
+        return None
+    if WINTER_BREAK_START <= current_date <= WINTER_SPECIAL_HOURS_END:
+        return WINTER_SPECIAL_OPERATING_HOURS
+    if WINTER_RETURN_HOURS_START <= current_date <= WINTER_RETURN_HOURS_END:
+        return WINTER_RETURN_OPERATING_HOURS
     if SUMMER_HOURS_START <= current_date <= SUMMER_HOURS_END:
         return SUMMER_OPERATING_HOURS
     return OPERATING_HOURS
