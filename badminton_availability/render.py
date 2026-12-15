@@ -3,7 +3,13 @@ from datetime import datetime, timedelta
 
 from jinja2 import Template
 
-from badminton_availability.config import AVAILABILITY_FILE, DAYS_SHOWN, HTML_FILE, TIMEZONE
+from badminton_availability.config import (
+    AVAILABILITY_FILE,
+    DAYS_SHOWN,
+    HTML_FILE,
+    TIMEZONE,
+    get_operating_hours,
+)
 
 
 HTML_TEMPLATE = """<!DOCTYPE html>
@@ -101,7 +107,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <div class="day{% if not day.in_range %} outside{% endif %}{% if day.is_today %} today{% endif %}">
       <div class="date">{{ day.label }}</div>
       {% if day.in_range %}
-        {% if day.slots %}
+        {% if day.closed %}
+        <div class="full">Closed</div>
+        {% elif day.slots %}
         <div class="slots">
           {% for start, end in day.slots %}<div class="slot"><span class="t">{{ start }}</span><span class="dash"> - </span><span class="t">{{ end }}</span></div>{% endfor %}
         </div>
@@ -145,6 +153,7 @@ def build_calendar(availability, today=None, days_shown=DAYS_SHOWN):
                 "label": f"{current.strftime('%b')} {current.day}" if show_month else str(current.day),
                 "in_range": today <= current <= last_day,
                 "is_today": current == today,
+                "closed": get_operating_hours(current) is None,
                 "slots": [_split_slot(s) for s in availability.get(current.isoformat(), [])],
             }
         )

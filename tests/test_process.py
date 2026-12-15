@@ -151,6 +151,36 @@ class AvailabilityTests(unittest.TestCase):
             [("10:00", "18:00")],
         )
 
+    def test_get_available_times_uses_winter_special_hours(self):
+        weekday = call_silently(get_available_times, date(2026, 12, 9), [], court_number=3)
+        weekend = call_silently(get_available_times, date(2026, 12, 12), [], court_number=3)
+
+        self.assertEqual(
+            [(start.strftime("%H:%M"), end.strftime("%H:%M")) for start, end in weekday],
+            [("07:00", "19:00")],
+        )
+        self.assertEqual(
+            [(start.strftime("%H:%M"), end.strftime("%H:%M")) for start, end in weekend],
+            [("10:00", "18:00")],
+        )
+
+    def test_get_available_times_returns_closed_during_winter_break(self):
+        available = call_silently(get_available_times, date(2026, 12, 19), [], court_number=3)
+        self.assertEqual(available, [])
+
+    def test_get_available_times_uses_winter_return_hours(self):
+        weekday = call_silently(get_available_times, date(2027, 1, 4), [], court_number=3)
+        weekend = call_silently(get_available_times, date(2027, 1, 9), [], court_number=3)
+
+        self.assertEqual(
+            [(start.strftime("%H:%M"), end.strftime("%H:%M")) for start, end in weekday],
+            [("08:00", "20:00")],
+        )
+        self.assertEqual(
+            [(start.strftime("%H:%M"), end.strftime("%H:%M")) for start, end in weekend],
+            [("10:00", "18:00")],
+        )
+
     def test_get_available_times_excludes_overlapping_events(self):
         events = [
             {

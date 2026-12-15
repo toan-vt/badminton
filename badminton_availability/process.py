@@ -149,6 +149,8 @@ def get_available_times(date, events_data, court_number=COURT_NUMBER):
 
     day_name = date.strftime("%A")
     operating_hours = get_operating_hours(date)
+    if operating_hours is None:
+        return []
     open_time_str, close_time_str = operating_hours[day_name]
     open_time = datetime.combine(date, parse_time(open_time_str).time())
     close_time = datetime.combine(date, parse_time(close_time_str).time())
