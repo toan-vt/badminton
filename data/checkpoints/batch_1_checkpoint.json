@@ -1,11 +1,5 @@
 [
   {
-    "title": "PE 164 3 5591",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483059966",
-    "event_id": "1483059966",
-    "description": "Wednesday, January 13, 2027, 11:30am - 12:45pm Woodruff PE Center Aerobics Room"
-  },
-  {
     "title": "Abs and Assets (Bethany)",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1485518190",
     "event_id": "1485518190",
@@ -348,6 +342,12 @@
     "description": "Thursday, January 14, 2027, 7pm - 8:30pm Woodruff PE Center Auxillary Court 1"
   },
   {
+    "title": "IM Supervisor Meeting",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1486367345",
+    "event_id": "1486367345",
+    "description": "Thursday, January 14, 2027, 7pm - 9pm Woodruff PE Center Large class room"
+  },
+  {
     "title": "CS Tennis",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562422",
     "event_id": "1483562422",
@@ -438,6 +438,18 @@
     "description": "Saturday, January 16, 2027, 8am - 11am Woodruff PE Center Pool shallow end, Woodruff PE Center Pool lap lane, Woodruff PE Center Pool diving well / deep end, Woodruff PE Center Pool"
   },
   {
+    "title": "Fitness Meeting",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1486264147",
+    "event_id": "1486264147",
+    "description": "Saturday, January 16, 2027, 9:30am - 1pm Woodruff PE Center Large class room"
+  },
+  {
+    "title": "Dance Net",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1486361562",
+    "event_id": "1486361562",
+    "description": "Saturday, January 16, 2027, 10am - 5pm Woodruff PE Center - Dance Studio"
+  },
+  {
     "title": "Rise & Ride (Julia)",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482059797",
     "event_id": "1482059797",
@@ -460,6 +472,12 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483113479",
     "event_id": "1483113479",
     "description": "Saturday, January 16, 2027, 2pm - 4pm Woodruff PE Center multipurpose room, wrestling,aerobics,yoga,martial arts"
+  },
+  {
+    "title": "Dance Net",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1486361563",
+    "event_id": "1486361563",
+    "description": "Sunday, January 17, 2027, 10am - 5pm Woodruff PE Center - Dance Studio"
   },
   {
     "title": "Hatha Yoga (Amishi)",
@@ -654,6 +672,12 @@
     "description": "Tuesday, January 19, 2027, 4pm - 7pm Woodruff PE Center Court #2, Woodruff PE Center Court #1, Woodruff PE Center Court #3, Woodruff PE Center Court #4, Woodruff PE Center Arena Court"
   },
   {
+    "title": "IM PA Meeting",
+    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1486362231",
+    "event_id": "1486362231",
+    "description": "Tuesday, January 19, 2027, 4pm - 5pm Woodruff PE Center 2nd conference room"
+  },
+  {
     "title": "Align & Flow (Stacy)",
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1482002432",
     "event_id": "1482002432",
@@ -736,11 +760,5 @@
     "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562423",
     "event_id": "1483562423",
     "description": "Tuesday, January 19, 2027, 7pm - 8:30pm Woodruff PE Center All Indoor Tennis courts"
-  },
-  {
-    "title": "CS Cycle & Tri",
-    "url": "https://25livepub.collegenet.com/calendars/25live-woodpec-cal?trumbaEmbed=view%3Devent%26eventid%3D1483562845",
-    "event_id": "1483562845",
-    "description": "Tuesday, January 19, 2027, 7pm - 8pm Woodruff PE Center Pool shallow end"
   }
 ]
